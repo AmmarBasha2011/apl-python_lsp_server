@@ -1,0 +1,20 @@
+{
+  "name": "python_lsp_server",
+  "package": "python-lsp-server",
+  "version": "1.0.0",
+  "title": "مكتبة python_lsp_server — مكتبة pylsp للغة APL للغة APL",
+  "description": "مكتبة pylsp للغة APL. كلمات عربية للغة APL تلف حزمة pylsp.",
+  "entry": "python_lsp_server_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "python-lsp-server"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "python_lsp_server"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-python_lsp_server"
+}
